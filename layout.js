@@ -1,0 +1,1 @@
+import './style.css'; export const metadata={title:'Guardian Angel Transport'}; export default function Layout({children}){return <html lang="en"><body>{children}</body></html>}
